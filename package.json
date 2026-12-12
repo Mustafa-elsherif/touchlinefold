@@ -1,0 +1,17 @@
+{
+  "name": "touchlinefold",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node qa/build.js",
+    "test": "node --test qa/*.test.js",
+    "check": "prettier --check web/*.js web/*.css web/*.html qa package.json",
+    "browser": "node qa/browser.js"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.66.0",
+    "prettier": "3.10.2"
+  }
+}
